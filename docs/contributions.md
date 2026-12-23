@@ -1,22 +1,27 @@
 # Authorship and AI assistance
 
-## Stage 1
+## Project author
 
-**Project author.** Defined the research objective, selected UNSW-NB15 and the
-research tasks, and specified constraints on leakage, reproducibility,
-local execution and reporting. These contributions are documented in the
-project brief.
+The author defined the academic question, selected UNSW-NB15, specified both
+classification tasks, required reproducibility and leakage controls, requested
+a dashboard and English report, and chose public release on GitHub.
 
-**OpenAI Codex.** Inspected the local environment, checked source information,
-obtained the mirrored training CSV, configured the project, generated the
-loader, analysis, tests and documentation, ran the checks and drafted the
-interpretation and proposed validation protocol. The reported counts came from
-local computation on the identified training file.
+## OpenAI Codex
 
-**Pending personal review.** Independent reproduction, code review and
-interpretation by the author have not been recorded. No model development
-or evaluation has occurred.
+Codex prepared the repository and dependency lock, located and verified mirror
+files, implemented the loader, EDA, grouping, preprocessing, models, scoring,
+dashboard and tests. Codex proposed the protocol, ran the experiments locally,
+reviewed aggregate outputs, drafted the analysis and documentation, tested
+the interface and published the repository at the author's request.
 
-For each later milestone, record the date, specific work completed personally,
-AI assistance, evidence reviewed and any decisions or corrections made.
-Only claim work actually performed.
+The scores come from local runs on the pinned public data. Synthetic rows
+only exercise tests. GitHub Actions checks code and saved results without
+downloading raw research data or fitting benchmark models.
+
+## Independent review
+
+The author's independent implementation, reproduction, analysis and oral
+defense have not been documented. Repository ownership and commit attribution
+alone do not establish personal authorship of the generated code. Any later
+contributions should identify the actual work, supporting evidence, date and
+assistance used. An application should describe the division of work accurately.

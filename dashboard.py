@@ -13,7 +13,7 @@ cv = json.loads((root / "validation.json").read_text(encoding="utf-8"))
 test = json.loads((root / "holdout.json").read_text(encoding="utf-8"))
 st.html("""
 <style>
-.block-container {max-width:1220px;padding-top:3rem}
+.block-container {max-width:1220px;padding-top:4.5rem}
 [data-testid="stMetric"] {background:white;border:1px solid #dfe7ed;
  border-radius:12px;padding:12px 18px}
 .kicker {color:#08766f;font:700 12px monospace;letter-spacing:1.6px}
@@ -58,14 +58,16 @@ with comparison:
     data = pd.DataFrame(rows)
     order = data.sort_values("Mean", ascending=False)["Model"].unique().tolist()
     base = alt.Chart(data).encode(y=alt.Y("Model:N", sort=order, title=None))
-    bars = base.mark_bar(size=24, cornerRadiusEnd=4).encode(
-        x=alt.X("Mean:Q", scale=alt.Scale(domain=[0, 1]), axis=alt.Axis(format=".0%"), title=None),
+    means = base.transform_filter(alt.datum.Fold == 1)
+    bars = means.mark_bar(size=24, cornerRadiusEnd=4).encode(
+        x=alt.X("Mean:Q", stack=None, scale=alt.Scale(domain=[0, 1.07]),
+                axis=alt.Axis(format=".0%", tickCount=5, orient="top"), title=None),
         color=alt.condition(alt.datum.Model == final["winner"], alt.value(teal), alt.value(blue)),
         tooltip=["Model", alt.Tooltip("Mean:Q", format=".4f")],
     )
     dots = base.mark_circle(size=46, color="#193953", stroke="white", opacity=1).encode(
         x="Score:Q", tooltip=["Model", "Fold", alt.Tooltip("Score:Q", format=".4f")])
-    labels = base.mark_text(align="right", dx=-12, color="white", fontWeight="bold").encode(
+    labels = means.mark_text(align="left", dx=10, color="#193953", fontSize=13, fontWeight="bold").encode(
         x="Mean:Q", text=alt.Text("Mean:Q", format=".3f"))
     st.altair_chart((bars + dots + labels).properties(height=235), width="stretch")
     st.caption("Teal marks the highest validation mean. The cards above use only the held-out test data.")
