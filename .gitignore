@@ -17,3 +17,7 @@ artifacts/
 *.rar
 *.7z
 *.gz
+.playwright-cli/
+output/playwright/
+*.joblib
+*.pkl

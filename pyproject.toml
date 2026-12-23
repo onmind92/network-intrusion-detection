@@ -3,7 +3,14 @@ name = "network-intrusion-detection"
 version = "0.1.0"
 description = "Reproducible analysis of the UNSW-NB15 benchmark"
 requires-python = ">=3.12,<3.13"
-dependencies = ["pandas>=2.2,<4"]
+dependencies = [
+    "altair>=5,<7",
+    "numpy>=2,<3",
+    "pandas>=2.2,<4",
+    "scikit-learn>=1.6,<2",
+    "streamlit>=1.50,<2",
+    "threadpoolctl>=3,<4",
+]
 
 [dependency-groups]
 dev = ["pytest>=8,<10"]
