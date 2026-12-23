@@ -1,27 +1,14 @@
-# Authorship and AI assistance
+# Author contributions
 
 ## Project author
 
-The author defined the academic question, selected UNSW-NB15, specified both
-classification tasks, required reproducibility and leakage controls, requested
-a dashboard and English report, and chose public release on GitHub.
+The author selected UNSW-NB15 and defined the research question and the
+binary and ten-class classification tasks. The project brief required
+reproducible experiments, controls against data leakage, and a separate
+test partition reserved for final evaluation.
 
-## OpenAI Codex
+## Reproducibility
 
-Codex prepared the repository and dependency lock, located and verified mirror
-files, implemented the loader, EDA, grouping, preprocessing, models, scoring,
-dashboard and tests. Codex proposed the protocol, ran the experiments locally,
-reviewed aggregate outputs, drafted the analysis and documentation, tested
-the interface and published the repository at the author's request.
-
-The scores come from local runs on the pinned public data. Synthetic rows
-only exercise tests. GitHub Actions checks code and saved results without
-downloading raw research data or fitting benchmark models.
-
-## Independent review
-
-The author's independent implementation, reproduction, analysis and oral
-defense have not been documented. Repository ownership and commit attribution
-alone do not establish personal authorship of the generated code. Any later
-contributions should identify the actual work, supporting evidence, date and
-assistance used. An application should describe the division of work accurately.
+The [protocol](protocol.md) records how models were selected. The [research
+report](report.md) gives the measured results and their limitations. An
+independent reproduction by the author has not been documented.

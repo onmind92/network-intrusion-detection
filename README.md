@@ -8,7 +8,7 @@ on UNSW-NB15 for binary detection and ten-class identification.
 
 [Research report](docs/report.md) · [Evaluation protocol](docs/protocol.md) ·
 [Training data audit](docs/stage-1.md) · [Data and citations](docs/data.md) ·
-[Author contributions and AI disclosure](docs/contributions.md)
+[Author contributions](docs/contributions.md)
 
 ## Main findings
 

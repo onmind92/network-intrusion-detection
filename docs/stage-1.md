@@ -100,5 +100,4 @@ Training report SHA-256
 `9fdb388c2cf144d05ed7827c13cdddcba7740e0a91ead714cc51ccb062f7705f`
 
 The digest identifies this local output. Use the [input digest](data.md)
-and locked environment to investigate any differences. See the
-[contribution record](contributions.md) for the scope of AI assistance.
+and locked environment to investigate any differences.

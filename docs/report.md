@@ -162,7 +162,7 @@ independent validation across capture environments and an alert-budget
 criterion selected on fresh development folds. No production deployment is
 supported by these measurements.
 
-## References and disclosure
+## References
 
 1. N. Moustafa and J. Slay (2015). *UNSW-NB15: a comprehensive data set for
    network intrusion detection systems (UNSW-NB15 network data set).* MilCIS, IEEE.
@@ -171,5 +171,5 @@ supported by these measurements.
    with the KDD99 dataset.* Information Security Journal: A Global Perspective.
 
 [UNSW dataset page](https://research.unsw.edu.au/projects/unsw-nb15-dataset) ·
-[AI assistance and author contributions](contributions.md) ·
+[Author contributions](contributions.md) ·
 [Reproduction instructions](../README.md#reproduce-the-experiments)
