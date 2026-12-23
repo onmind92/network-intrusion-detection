@@ -23,7 +23,7 @@ def scores(y, probabilities, classes, binary):
     predictions = classes[probabilities.argmax(axis=1)]
     matrix = confusion_matrix(y, predictions, labels=classes)
     p, r, f, support = precision_recall_fscore_support(
-        y, predictions, labels=classes, zero_division=0
+        y, predictions, labels=classes, average=None, zero_division=0
     )
     metrics = {"macro_f1": float(f.mean()), "accuracy": float(np.trace(matrix) / len(y))}
     if binary:
